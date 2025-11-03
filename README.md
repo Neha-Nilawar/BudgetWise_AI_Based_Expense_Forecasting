@@ -8,6 +8,180 @@ By combining **machine learning**, **deep learning**, and **time series forecast
 This project aims to simplify **personal finance planning** by analyzing past spending patterns, identifying trends, and forecasting future expenses using intelligent algorithms.
 The application integrates data visualization, predictive analytics, and budget optimization in a **user-friendly Streamlit dashboard**.
 
+# ⚡ **Quick Start Guide — BudgetWise AI Expense Forecaster**
+
+This section explains how to **set up, install dependencies, train models, and launch** the Streamlit dashboard for the BudgetWise AI project.
+
+---
+
+## 🧩 **1. Create a Virtual Environment**
+
+```bash
+python -m venv venv
+```
+
+### 🔍 Explanation:
+
+* Creates a **virtual environment** named `venv` inside your project folder.
+* It isolates your project’s dependencies from the system’s global Python packages.
+
+✅ *Best practice: Always work inside a virtual environment to avoid version conflicts.*
+
+---
+
+## ⚙️ **2. Allow Execution of Scripts (Windows PowerShell)**
+
+```bash
+Set-ExecutionPolicy -Scope Process -ExecutionPolicy Bypass
+```
+
+### 🔍 Explanation:
+
+* Allows PowerShell to **temporarily run scripts** within this session.
+* Without this, the virtual environment activation script may be blocked.
+
+✅ *This change is temporary and applies only to the current terminal session.*
+
+---
+
+## ▶️ **3. Activate the Virtual Environment**
+
+```bash
+.\venv\Scripts\activate
+```
+
+### 🔍 Explanation:
+
+* Activates the environment so that any Python commands now use the `venv` environment.
+* You’ll see `(venv)` appear in your terminal, confirming activation.
+
+✅ *Keep this environment active for all further steps.*
+
+---
+
+## 🧠 **4. Run Automated Setup**
+
+```bash
+python setup.py --install-all
+```
+
+### 🔍 Explanation:
+
+* Executes the `setup.py` script which automatically:
+
+  * Installs dependencies,
+  * Sets up project directories,
+  * Prepares configuration files.
+
+✅ *This is a quick one-step setup process to initialize the environment.*
+
+---
+
+## 🚀 **5. Quick Start Execution**
+
+```bash
+python quick_start.py
+```
+
+### 🔍 Explanation:
+
+* Automatically **trains forecasting models** on sample or provided data.
+* **Launches the dashboard** after successful model training.
+
+✅ *Best option for first-time users who want to see the complete system in action instantly.*
+
+---
+
+## 📦 **6. Install Required Dependencies (Manual Option)**
+
+```bash
+pip install -r requirements.txt
+```
+
+### 🔍 Explanation:
+
+* Installs all Python libraries listed in the `requirements.txt` file, including ML/DL and visualization packages.
+
+✅ *Use this step if the automated setup didn’t complete installation.*
+
+---
+
+## 🧮 **7. Train the Forecasting Models**
+
+```bash
+python train_models.py
+```
+
+### 🔍 Explanation:
+
+* Loads your expense data and trains various **forecasting models** like:
+
+  * Prophet
+  * ARIMA
+  * LSTM or GRU (if configured)
+* Stores trained models in the designated directory for reuse.
+
+✅ *After completion, your AI models will be ready for predictions.*
+
+---
+
+## 📊 **8. Install Plotly (Visualization Library)**
+
+```bash
+pip install plotly
+```
+
+### 🔍 Explanation:
+
+* Installs **Plotly**, used for generating interactive charts and graphs in the dashboard.
+
+✅ *Essential for rendering financial and forecasting visualizations.*
+
+---
+
+## 🌐 **9. Install Streamlit (Dashboard Framework)**
+
+```bash
+pip install streamlit
+```
+
+### 🔍 Explanation:
+
+* Installs **Streamlit**, the web framework that powers the BudgetWise dashboard interface.
+
+✅ *Required to launch and run the dashboard locally.*
+
+---
+
+## 🖥️ **10. Launch Streamlit Dashboard**
+
+```bash
+python -m streamlit run src/app.py
+```
+
+### 🔍 Explanation:
+
+* Starts the Streamlit server and launches the **BudgetWise dashboard**.
+* Opens automatically at:
+  👉 **[http://localhost:8501/](http://localhost:8501/)**
+
+---
+
+## ✅ **Summary Table**
+
+| Step | Command                                                      | Purpose                           |
+| ---- | ------------------------------------------------------------ | --------------------------------- |
+| 1    | `python -m venv venv`                                        | Create virtual environment        |
+| 2    | `Set-ExecutionPolicy -Scope Process -ExecutionPolicy Bypass` | Allow PowerShell script execution |
+| 3    | `.\venv\Scripts\activate`                                    | Activate the virtual environment  |
+| 4    | `python setup.py --install-all`                              | Run automated setup and install   |
+| 5    | `python quick_start.py`                                      | Train models & launch dashboard   |
+| 6    | `pip install -r requirements.txt`                            | Install required dependencies     |
+| 7    | `python train_models.py`                                     | Train forecasting models          |
+| 8    | `pip install plotly`                                         | Install Plotly for visualization  |
+| 9    | `pip install streamlit`                                      | Install Streamlit framework       |
+| 10   | `python -m streamlit run src/app.py`                         | Launch interactive dashboard      |
+
 ---
 
 ## 🎯 **Objectives**
